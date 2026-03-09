@@ -1,16 +1,194 @@
-## Hi there 👋
+<!-- Header Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hey%20there%2C%20I'm%20Tony%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Android%20Engineer%20%7C%20Performance%20Obsessed%20%7C%20Kotlin%20Purist&descAlignY=55&descSize=18" width="100%"/>
+</p>
 
-<!--
-**androidexpert35/androidexpert35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Typing SVG -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7F52FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=Building+high-performance+Android+apps+%F0%9F%9A%80;Clean+Architecture+%E2%80%A2+MVVM+%E2%80%A2+Jetpack+Compose;Turning+coffee+into+Kotlin+since+2015+%E2%98%95" alt="Typing SVG" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<!-- Social Badges -->
+<p align="center">
+  <a href="https://github.com/androidexpert35?tab=followers">
+    <img src="https://img.shields.io/github/followers/androidexpert35?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=1a1b27" alt="GitHub Followers"/>
+  </a>
+  <a href="https://github.com/androidexpert35?tab=repositories">
+    <img src="https://img.shields.io/badge/Public%20Repos-8+-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="Repos"/>
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.tony.appbooster">
+    <img src="https://img.shields.io/badge/Google%20Play-Published-brightgreen?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=androidexpert35&style=for-the-badge&color=7F52FF&label=Profile+Views" alt="Profile Views"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 About Me
+
+```kotlin
+object Tony {
+    val role       = "Android Engineer"
+    val languages  = listOf("Kotlin", "Java")
+    val architecture = listOf("Clean Architecture", "MVVM", "UDF")
+    val techStack  = mapOf(
+        "UI"         to "Jetpack Compose + Material 3",
+        "DI"         to "Hilt",
+        "Async"      to "Coroutines + Flow",
+        "Storage"    to "DataStore • Room",
+        "Testing"    to "JUnit • MockK • Turbine",
+        "CI/CD"      to "GitHub Actions",
+        "Shell"      to "Shizuku • ADB"
+    )
+
+    val motto = "Performance first. Clean code always. Ship it. 🚀"
+}
+```
+
+> I'm a passionate Android developer who builds **high-performance**, **production-grade** Kotlin applications. I love diving deep into the Android runtime, optimizing every frame, and crafting pixel-perfect Material 3 UIs. When I'm not shipping apps to Google Play, you'll find me creating Magisk modules that push Android devices to their limits.
+
+---
+
+## 🚀 Featured Project
+
+<table>
+<tr>
+<td width="100" align="center">
+  <img src="https://img.shields.io/badge/🚀-OptiDroid-7F52FF?style=for-the-badge" alt="OptiDroid"/>
+</td>
+<td>
+
+### [OptiDroid](https://github.com/androidexpert35/AppBooster) — *Supercharge your Android device performance*
+
+A modern Android app that optimizes the ART (Android Runtime) compilation of every installed app on your device. It leverages `dex2oat` — Android's ahead-of-time compiler — to re-compile apps with aggressive optimization profiles, resulting in **faster app launches**, **smoother scrolling**, and **better overall performance**.
+
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-2.3-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Jetpack_Compose-Material_3-4285F4?logo=jetpackcompose&logoColor=white" alt="Compose"/>
+  <img src="https://img.shields.io/badge/Architecture-MVVM_+_Clean-orange" alt="Architecture"/>
+  <img src="https://img.shields.io/badge/Google_Play-Published-brightgreen?logo=googleplay&logoColor=white" alt="Play Store"/>
+</p>
+
+**Key Highlights:**
+- ⚡ One-tap batch optimization with real-time progress streaming
+- 🔐 Privileged shell access via Shizuku — no root required
+- 🎨 Material Design 3 Expressive with dynamic color & 60fps animations
+- 🏗️ Clean Architecture with strict layer separation & full KDoc
+
+<a href="https://play.google.com/store/apps/details?id=com.tony.appbooster">
+  <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="180"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,git,github,githubactions,figma,idea&theme=dark" alt="Tech Stack"/>
+</p>
+
+| Category | Technologies |
+|:--------:|:------------|
+| **Language** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| **UI** | ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Material 3](https://img.shields.io/badge/Material_3-757575?style=flat-square&logo=materialdesign&logoColor=white) |
+| **Architecture** | ![MVVM](https://img.shields.io/badge/MVVM-FF6F00?style=flat-square) ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-00897B?style=flat-square) ![UDF](https://img.shields.io/badge/UDF-5C6BC0?style=flat-square) |
+| **DI** | ![Hilt](https://img.shields.io/badge/Hilt-34A853?style=flat-square&logo=google&logoColor=white) |
+| **Async** | ![Coroutines](https://img.shields.io/badge/Coroutines-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Flow](https://img.shields.io/badge/StateFlow_/_SharedFlow-7F52FF?style=flat-square) |
+| **Testing** | ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![MockK](https://img.shields.io/badge/MockK-FF6D00?style=flat-square) ![Turbine](https://img.shields.io/badge/Turbine-1565C0?style=flat-square) |
+| **CI/CD** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **System** | ![Shizuku](https://img.shields.io/badge/Shizuku-00BCD4?style=flat-square) ![ADB](https://img.shields.io/badge/ADB-3DDC84?style=flat-square&logo=android&logoColor=white) ![Magisk](https://img.shields.io/badge/Magisk-00AF9C?style=flat-square) |
+
+---
+
+## 📂 All Projects
+
+| Project | Description | Tech |
+|:--------|:------------|:-----|
+| 🚀 **[OptiDroid (AppBooster)](https://github.com/androidexpert35/AppBooster)** | ART runtime optimizer — batch compile all apps via dex2oat | Kotlin, Compose, Shizuku, Clean Arch |
+| 🔊 **[XTREMEMusic Magisk](https://github.com/androidexpert35/XTREMEMusic-magisk-official)** | Multi-engine audio enhancement Magisk module | Magisk, Shell |
+| 🎵 **[SoundEnhancement Unlocker](https://github.com/androidexpert35/SoundEnhancement-Unlocker)** | Unlock ClearPhase™, xLOUD™ & ClearStereo™ on Xperia | Magisk, Shell |
+| 🎧 **[Magisk aptX HD Enabler](https://github.com/androidexpert35/Magisk-aptX-HD-Enabler)** | Enable Hi-Res Bluetooth aptX™ HD systemlessly | Magisk, Shell |
+| 🎶 **[Hi-Performance DAC Enabler](https://github.com/androidexpert35/Hi-Performance-DAC-Enabler)** | Enable high-performance DAC output on Android | Magisk, Shell |
+| ⚙️ **[Magisk init.d](https://github.com/androidexpert35/Magisk-init.d)** | First Magisk module to enable init.d on any device | Magisk, Shell |
+
+---
+
+## 🏗️ Architecture Philosophy
+
+I believe in building apps that are **fast**, **maintainable**, and **testable**. Every project follows these principles:
+
+```
+┌──────────────────────────────────────────────────────────────┐
+│                    🎨 Presentation Layer                      │
+│         Jetpack Compose  •  ViewModels  •  UiState           │
+├──────────────────────────────────────────────────────────────┤
+│                    🧠 Domain Layer (Pure Kotlin)              │
+│         Use Cases  •  Repository Interfaces  •  Entities     │
+├──────────────────────────────────────────────────────────────┤
+│                    💾 Data Layer                              │
+│         Repository Impls  •  DataSources  •  API Clients     │
+└──────────────────────────────────────────────────────────────┘
+
+        State flows ⬇️ down  |  Events flow ⬆️ up
+```
+
+> **Performance first** — 60fps or bust. **Clean code always** — strict layer separation with zero shortcuts. **Ship it** — CI/CD with automated releases on every merge.
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=androidexpert35&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7F52FF&icon_color=7F52FF&text_color=c9d1d9&ring_color=7F52FF" alt="GitHub Stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=androidexpert35&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7F52FF&text_color=c9d1d9" alt="Top Languages" height="180"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=androidexpert35&theme=tokyonight&hide_border=true&background=0d1117&ring=7F52FF&fire=7F52FF&currStreakLabel=7F52FF&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=555555" alt="GitHub Streak" width="700"/>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=androidexpert35&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies"/>
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=androidexpert35&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=7F52FF&line=7F52FF&point=ffffff&area=true&area_color=7F52FF" alt="Activity Graph" width="100%"/>
+</p>
+
+
+## 💬 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/androidexpert35">
+    <img src="https://img.shields.io/badge/GitHub-androidexpert35-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://play.google.com/store/apps/developer?id=Tony">
+    <img src="https://img.shields.io/badge/Google%20Play-Developer-brightgreen?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+</p>
+
+<p align="center">
+  <strong>Made with ❤️ and Kotlin</strong>
+  <br/>
+  <sub>⭐ Star my repos if you find them useful!</sub>
+</p>
