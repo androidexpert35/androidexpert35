@@ -6,7 +6,7 @@
 <!-- Typing SVG -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7F52FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=Building+high-performance+Android+apps+%F0%9F%9A%80;Clean+Architecture+%E2%80%A2+MVVM+%E2%80%A2+Jetpack+Compose;Turning+coffee+into+Kotlin+since+2015+%E2%98%95" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7F52FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=Building+high-performance+Android+apps+%F0%9F%9A%80;Clean+Architecture+%E2%80%A2+MVVM+%E2%80%A2+Jetpack+Compose;Turning+coffee+into+Kotlin+since+2017+%E2%98%95" alt="Typing SVG" />
   </a>
 </p>
 
