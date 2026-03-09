@@ -51,7 +51,7 @@ object Tony {
 }
 ```
 
-> I'm a passionate Android developer who builds **high-performance**, **production-grade** Kotlin applications. I love diving deep into the Android runtime, optimizing every frame, and crafting pixel-perfect Material 3 UIs. When I'm not shipping apps to Google Play, you'll find me creating Magisk modules that push Android devices to their limits.
+> I'm **Tony**, a Senior Android Engineer. I specialize in designing and delivering innovative, high-quality Android applications with a passion for excellence. I build production-grade apps using **Clean Architecture**, **MVVM + UDF**, and **Jetpack Compose**, while maintaining rigorous testing strategies.I love diving deep into the Android runtime, optimizing every frame, and crafting pixel-perfect Material 3 UIs. When I'm not shipping apps to Google Play, you'll find me creating Magisk modules that push Android devices to their absolute limits.
 
 ---
 
