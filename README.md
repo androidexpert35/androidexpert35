@@ -30,12 +30,12 @@
 
 ```kotlin
 object Tony {
-    val role       = "Android Engineer"
-    val languages  = listOf("Kotlin", "Java")
+    val role       = "Senior Android Engineer"
+    val languages  = listOf("Kotlin", "Java", "C", )
     val architecture = listOf("Clean Architecture", "MVVM", "UDF")
     val techStack  = mapOf(
         "UI"         to "Jetpack Compose + Material 3",
-        "DI"         to "Hilt",
+        "DI"         to "Hilt + Koin",
         "Async"      to "Coroutines + Flow",
         "Storage"    to "DataStore • Room",
         "Testing"    to "JUnit • MockK • Turbine",
