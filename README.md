@@ -31,16 +31,20 @@
 ```kotlin
 object Tony {
     val role       = "Senior Android Engineer"
-    val languages  = listOf("Kotlin", "Java", "C", )
-    val architecture = listOf("Clean Architecture", "MVVM", "UDF")
-    val techStack  = mapOf(
-        "UI"         to "Jetpack Compose + Material 3",
-        "DI"         to "Hilt + Koin",
-        "Async"      to "Coroutines + Flow",
-        "Storage"    to "DataStore • Room",
-        "Testing"    to "JUnit • MockK • Turbine",
-        "CI/CD"      to "GitHub Actions",
-        "Shell"      to "Shizuku • ADB"
+    val languages   = listOf("Kotlin", "Java", "C", "HTML/CSS")
+    val spoken      = mapOf("Italian" to "C2 🇮🇹", "English" to "C1 🇬🇧", "Spanish" to "C1 🇪🇸")
+    val architecture = listOf("Clean Architecture", "MVVM", "UDF", "SOLID")
+   val techStack   = mapOf(
+        "UI"         to "Jetpack Compose + Material 3 Expressive",
+        "DI"         to "Hilt • Koin",
+        "Async"      to "Coroutines + StateFlow / SharedFlow",
+        "Multiplatform" to "Kotlin Multiplatform (KMP)",
+        "Storage"    to "DataStore • Room • SQLite • Firestore",
+        "Backend"    to "RESTful APIs • OpenAPI",
+        "Testing"    to "JUnit • MockK • Turbine • Instrumented Tests",
+        "CI/CD"      to "GitHub Actions • Gitflow",
+        "Firebase"   to "Firestore • Analytics",
+        "Shell"      to "Shizuku • ADB • Magisk"
     )
 
     val motto = "Performance first. Clean code always. Ship it. 🚀"
@@ -90,21 +94,24 @@ A modern Android app that optimizes the ART (Android Runtime) compilation of eve
 ## 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,git,github,githubactions,figma,idea&theme=dark" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,git,github,githubactions,firebase,figma,idea,wordpress,linux&theme=dark" alt="Tech Stack"/>
 </p>
 
 | Category | Technologies |
 |:--------:|:------------|
-| **Language** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| **UI** | ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Material 3](https://img.shields.io/badge/Material_3-757575?style=flat-square&logo=materialdesign&logoColor=white) |
-| **Architecture** | ![MVVM](https://img.shields.io/badge/MVVM-FF6F00?style=flat-square) ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-00897B?style=flat-square) ![UDF](https://img.shields.io/badge/UDF-5C6BC0?style=flat-square) |
-| **DI** | ![Hilt](https://img.shields.io/badge/Hilt-34A853?style=flat-square&logo=google&logoColor=white) |
-| **Async** | ![Coroutines](https://img.shields.io/badge/Coroutines-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Flow](https://img.shields.io/badge/StateFlow_/_SharedFlow-7F52FF?style=flat-square) |
-| **Testing** | ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![MockK](https://img.shields.io/badge/MockK-FF6D00?style=flat-square) ![Turbine](https://img.shields.io/badge/Turbine-1565C0?style=flat-square) |
-| **CI/CD** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **Languages** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **UI** | ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Material 3](https://img.shields.io/badge/Material_3-757575?style=flat-square&logo=materialdesign&logoColor=white) ![XML Layouts](https://img.shields.io/badge/XML_Layouts-0D47A1?style=flat-square) |
+| **Architecture** | ![MVVM](https://img.shields.io/badge/MVVM-FF6F00?style=flat-square) ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-00897B?style=flat-square) ![UDF](https://img.shields.io/badge/UDF-5C6BC0?style=flat-square) ![SOLID](https://img.shields.io/badge/SOLID-E91E63?style=flat-square) |
+| **DI** | ![Hilt](https://img.shields.io/badge/Hilt-34A853?style=flat-square&logo=google&logoColor=white) ![Koin](https://img.shields.io/badge/Koin-FFC107?style=flat-square) |
+| **Multiplatform** | ![KMP](https://img.shields.io/badge/Kotlin_Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
+| **Async** | ![Coroutines](https://img.shields.io/badge/Coroutines-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![StateFlow](https://img.shields.io/badge/StateFlow_/_SharedFlow-7F52FF?style=flat-square) |
+| **Storage** | ![Room](https://img.shields.io/badge/Room-4285F4?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![DataStore](https://img.shields.io/badge/DataStore-34A853?style=flat-square) ![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
+| **Backend** | ![REST](https://img.shields.io/badge/RESTful_APIs-009688?style=flat-square) ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white) |
+| **Testing** | ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![MockK](https://img.shields.io/badge/MockK-FF6D00?style=flat-square) ![Turbine](https://img.shields.io/badge/Turbine-1565C0?style=flat-square) ![Instrumented](https://img.shields.io/badge/Instrumented_Tests-3DDC84?style=flat-square&logo=android&logoColor=white) |
+| **CI/CD** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Gitflow](https://img.shields.io/badge/Gitflow-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Firebase** | ![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Analytics](https://img.shields.io/badge/Analytics-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
 | **System** | ![Shizuku](https://img.shields.io/badge/Shizuku-00BCD4?style=flat-square) ![ADB](https://img.shields.io/badge/ADB-3DDC84?style=flat-square&logo=android&logoColor=white) ![Magisk](https://img.shields.io/badge/Magisk-00AF9C?style=flat-square) |
-
----
+| **OS** | ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) |
 
 ## 📂 All Projects
 
@@ -138,7 +145,7 @@ I believe in building apps that are **fast**, **maintainable**, and **testable**
         State flows ⬇️ down  |  Events flow ⬆️ up
 ```
 
-> **Performance first** — 60fps or bust. **Clean code always** — strict layer separation with zero shortcuts. **Ship it** — CI/CD with automated releases on every merge.
+> **SOLID foundations** — every class has one reason to change. **UDF everywhere** — predictable state, zero surprises. **Test it or it doesn't exist** — Unit + Instrumented coverage on every critical path - **Performance first** — 60fps or bust. **Clean code always** — strict layer separation with zero shortcuts. **Ship it** — CI/CD with automated releases on every merge.
 
 ---
 
@@ -169,6 +176,7 @@ I believe in building apps that are **fast**, **maintainable**, and **testable**
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=androidexpert35&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=7F52FF&line=7F52FF&point=ffffff&area=true&area_color=7F52FF" alt="Activity Graph" width="100%"/>
 </p>
 
+---
 
 ## 💬 Let's Connect
 
@@ -176,7 +184,16 @@ I believe in building apps that are **fast**, **maintainable**, and **testable**
   <a href="https://github.com/androidexpert35">
     <img src="https://img.shields.io/badge/GitHub-androidexpert35-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://play.google.com/store/apps/developer?id=Tony">
+  <a href="https://www.linkedin.com/in/antonio-cirielli">
+    <img src="https://img.shields.io/badge/LinkedIn-Antonio%20Cirielli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:business@antoniocirielli.it">
+    <img src="https://img.shields.io/badge/Email-business@antoniocirielli.it-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.tony.appbooster">
+    <img src="https://img.shields.io/badge/Google%20Play-Developer-brightgreen?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/>
+  </a>
+  <a href="https://play.google.com/store/apps/dev?id=7477304117395410284">
     <img src="https://img.shields.io/badge/Google%20Play-Developer-brightgreen?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/>
   </a>
 </p>
