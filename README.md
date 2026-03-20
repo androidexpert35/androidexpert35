@@ -31,7 +31,7 @@
 ```kotlin
 object Tony {
     val role       = "Senior Android Engineer"
-    val languages   = listOf("Kotlin", "Java", "C", "HTML/CSS")
+    val languages   = listOf("Kotlin", "Java", "C", "JavaScript", "HTML/CSS")
     val spoken      = mapOf("Italian" to "C2 🇮🇹", "English" to "C1 🇬🇧", "Spanish" to "C1 🇪🇸")
     val architecture = listOf("Clean Architecture", "MVVM", "UDF", "SOLID")
    val techStack   = mapOf(
@@ -55,7 +55,7 @@ object Tony {
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 <table>
 <tr>
@@ -87,6 +87,36 @@ A modern Android app that optimizes the ART (Android Runtime) compilation of eve
 
 </td>
 </tr>
+<tr>
+<td width="100" align="center">
+  <img src="https://img.shields.io/badge/📄-DocuFlow-3b82f6?style=for-the-badge" alt="DocuFlow"/>
+</td>
+<td>
+
+### [DocuFlow](https://github.com/androidexpert35/docuflow) — *Sleek Markdown-to-PDF converter with live preview*
+
+A client-side Markdown editor and PDF generator — no server, no sign-up, no data leaves your browser. Features a **split-pane live preview**, **real-time editor syntax highlighting**, code highlighting for 300+ languages via Prism.js, and a **clickable table of contents** that works inside the generated PDF.
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Prism.js-Syntax_Highlighting-1a1b27?logo=data:image/svg+xml;base64,&logoColor=white" alt="Prism.js"/>
+  <img src="https://img.shields.io/badge/html2pdf.js-PDF_Engine-E34F26?logo=html5&logoColor=white" alt="html2pdf.js"/>
+  <img src="https://img.shields.io/badge/Zero-Backend-f59e0b" alt="Zero Backend"/>
+</p>
+
+**Key Highlights:**
+- ✍️ Real-time Markdown syntax highlighting in the editor (headings, bold, code, links, tables…)
+- 📄 One-click high-quality A4 PDF export — entirely in the browser
+- 🔗 Clickable TOC with internal anchor links that survive PDF generation
+- 📐 Smart page breaks — headings never orphaned from their content
+- 🖥️ Resizable split panels & fully responsive layout
+
+<a href="https://www.antoniocirielli.it/tools/md-to-pdf-converter">
+  <img src="https://img.shields.io/badge/🌐_Live_Demo-antoniocirielli.it-3b82f6?style=for-the-badge" alt="Live Demo"/>
+</a>
+
+</td>
+</tr>
 </table>
 
 ---
@@ -99,7 +129,7 @@ A modern Android app that optimizes the ART (Android Runtime) compilation of eve
 
 | Category | Technologies |
 |:--------:|:------------|
-| **Languages** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Languages** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) |
 | **UI** | ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Material 3](https://img.shields.io/badge/Material_3-757575?style=flat-square&logo=materialdesign&logoColor=white) ![XML Layouts](https://img.shields.io/badge/XML_Layouts-0D47A1?style=flat-square) |
 | **Architecture** | ![MVVM](https://img.shields.io/badge/MVVM-FF6F00?style=flat-square) ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-00897B?style=flat-square) ![UDF](https://img.shields.io/badge/UDF-5C6BC0?style=flat-square) ![SOLID](https://img.shields.io/badge/SOLID-E91E63?style=flat-square) |
 | **DI** | ![Hilt](https://img.shields.io/badge/Hilt-34A853?style=flat-square&logo=google&logoColor=white) ![Koin](https://img.shields.io/badge/Koin-FFC107?style=flat-square) |
@@ -123,6 +153,7 @@ A modern Android app that optimizes the ART (Android Runtime) compilation of eve
 | 🎧 **[Magisk aptX HD Enabler](https://github.com/androidexpert35/Magisk-aptX-HD-Enabler)** | Enable Hi-Res Bluetooth aptX™ HD systemlessly | Magisk, Shell |
 | 🎶 **[Hi-Performance DAC Enabler](https://github.com/androidexpert35/Hi-Performance-DAC-Enabler)** | Enable high-performance DAC output on Android | Magisk, Shell |
 | ⚙️ **[Magisk init.d](https://github.com/androidexpert35/Magisk-init.d)** | First Magisk module to enable init.d on any device | Magisk, Shell |
+| 📄 **[DocuFlow](https://github.com/androidexpert35/docuflow)** | Sleek client-side Markdown-to-PDF converter with live preview, real-time editor syntax highlighting & clickable TOC | HTML, CSS, JavaScript, Prism.js |
 
 ---
 
