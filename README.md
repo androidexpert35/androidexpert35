@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/github/followers/androidexpert35?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=1a1b27" alt="GitHub Followers"/>
   </a>
   <a href="https://github.com/androidexpert35?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20Repos-8+-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="Repos"/>
+    <img src="https://img.shields.io/badge/Public%20Repos-10+-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="Repos"/>
   </a>
   <a href="https://play.google.com/store/apps/details?id=com.tony.appbooster">
     <img src="https://img.shields.io/badge/Google%20Play-Published-brightgreen?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/>
@@ -60,6 +60,65 @@ object Tony {
 <table>
 <tr>
 <td width="100" align="center">
+  <img src="https://img.shields.io/badge/🎧-Audiophile-7F52FF?style=for-the-badge" alt="Audiophile"/>
+</td>
+<td>
+
+### [Audiophile Music Player](https://github.com/androidexpert35/audiophile-music-player) — *Bit-perfect, offline-first playback for people who can hear the difference*
+
+An audiophile-grade Android music player that **decodes audio itself and bypasses the Android system mixer entirely**. When a class-compliant USB DAC is connected, it drives it over raw `libusb` UAC2 isochronous transfers — skipping AudioFlinger completely — and reports, in real time, exactly what path your music took to reach your ears.
+
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-2.3-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Jetpack_Compose-Material_3-4285F4?logo=jetpackcompose&logoColor=white" alt="Compose"/>
+  <img src="https://img.shields.io/badge/FFmpeg-JNI/NDK-007808?logo=ffmpeg&logoColor=white" alt="FFmpeg JNI"/>
+  <img src="https://img.shields.io/badge/Architecture-Clean_+_MVVM_+_UDF-orange" alt="Architecture"/>
+  <img src="https://img.shields.io/badge/Google_Play-Published-brightgreen?logo=googleplay&logoColor=white" alt="Play Store"/>
+</p>
+
+**Key Highlights:**
+- 🎯 Dual playback engine — battery-friendly ExoPlayer + a custom FFmpeg (JNI) decoder for bit-perfect / hi-res / DSD, hot-swappable mid-track
+- 🔌 Total Android bypass over USB — claims the DAC via `libusb` and drives raw UAC2 isochronous transfers, plus DSD / DoP passthrough
+- 🩹 Lossy Audio Restoration & Hi-Res Dynamic Remaster — real FFmpeg `libavfilter` DSP that rebuilds detail lost to compression and over-loud masters
+- 📊 Honest, live telemetry — a genuine `isBitPerfect` flag that's only `true` when the OS confirmed it, never assumed
+
+<a href="https://play.google.com/store/apps/details?id=com.androidexpert35.audiophilemusicplayer">
+  <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="180"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="100" align="center">
+  <img src="https://img.shields.io/badge/🤖-NotifAI-FF6F00?style=for-the-badge" alt="NotifAI"/>
+</td>
+<td>
+
+### [NotifAI](https://github.com/androidexpert35/ai-notification-resume) — *Your notifications, summarized by AI — never leaving your device*
+
+An intelligent Android app that captures incoming notifications and generates concise, human-friendly summaries **powered entirely by on-device AI**. No cloud, no servers, no data ever leaves your phone. A multi-engine architecture auto-selects the best model for your hardware — zero configuration required.
+
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-2.3-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Jetpack_Compose-Material_3-4285F4?logo=jetpackcompose&logoColor=white" alt="Compose"/>
+  <img src="https://img.shields.io/badge/AI-100%25_On--Device-FF6F00?logo=google&logoColor=white" alt="On-Device AI"/>
+  <img src="https://img.shields.io/badge/Google_Play-Published-brightgreen?logo=googleplay&logoColor=white" alt="Play Store"/>
+</p>
+
+**Key Highlights:**
+- 🧠 Multi-engine on-device inference — Gemma 4 (E2B / E4B) and Gemini Nano, auto-picked from your device's RAM & capabilities
+- 🛡️ Privacy by design — all AI runs locally, works in airplane mode, no PII ever written to logs
+- 🎯 Automatic best-model suggestion — profiles your hardware during onboarding, no technical choices required
+- 🗑️ Full data control — per-app exclusion, retention limits, and one-tap wipe of all stored history
+
+<a href="https://play.google.com/store/apps/details?id=com.androidexpert35.notifai">
+  <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="180"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="100" align="center">
   <img src="https://img.shields.io/badge/🚀-OptiDroid-7F52FF?style=for-the-badge" alt="OptiDroid"/>
 </td>
 <td>
@@ -83,36 +142,6 @@ A modern Android app that optimizes the ART (Android Runtime) compilation of eve
 
 <a href="https://play.google.com/store/apps/details?id=com.tony.appbooster">
   <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="180"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="100" align="center">
-  <img src="https://img.shields.io/badge/📄-DocuFlow-3b82f6?style=for-the-badge" alt="DocuFlow"/>
-</td>
-<td>
-
-### [DocuFlow](https://github.com/androidexpert35/docuflow) — *Sleek Markdown-to-PDF converter with live preview*
-
-A client-side Markdown editor and PDF generator — no server, no sign-up, no data leaves your browser. Features a **split-pane live preview**, **real-time editor syntax highlighting**, code highlighting for 300+ languages via Prism.js, and a **clickable table of contents** that works inside the generated PDF.
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Prism.js-Syntax_Highlighting-1a1b27?logo=data:image/svg+xml;base64,&logoColor=white" alt="Prism.js"/>
-  <img src="https://img.shields.io/badge/html2pdf.js-PDF_Engine-E34F26?logo=html5&logoColor=white" alt="html2pdf.js"/>
-  <img src="https://img.shields.io/badge/Zero-Backend-f59e0b" alt="Zero Backend"/>
-</p>
-
-**Key Highlights:**
-- ✍️ Real-time Markdown syntax highlighting in the editor (headings, bold, code, links, tables…)
-- 📄 One-click high-quality A4 PDF export — entirely in the browser
-- 🔗 Clickable TOC with internal anchor links that survive PDF generation
-- 📐 Smart page breaks — headings never orphaned from their content
-- 🖥️ Resizable split panels & fully responsive layout
-
-<a href="https://www.antoniocirielli.it/tools/md-to-pdf-converter">
-  <img src="https://img.shields.io/badge/🌐_Live_Demo-antoniocirielli.it-3b82f6?style=for-the-badge" alt="Live Demo"/>
 </a>
 
 </td>
@@ -147,13 +176,15 @@ A client-side Markdown editor and PDF generator — no server, no sign-up, no da
 
 | Project | Description | Tech |
 |:--------|:------------|:-----|
+| 🎧 **[Audiophile Music Player](https://github.com/androidexpert35/audiophile-music-player)** | Bit-perfect, offline-first player — USB DAC direct path, FFmpeg decoder, DSD/DoP | Kotlin, Compose, FFmpeg/NDK, Clean Arch |
+| 🤖 **[NotifAI](https://github.com/androidexpert35/ai-notification-resume)** | On-device AI notification summaries — 100% private, multi-engine (Gemma / Gemini Nano) | Kotlin, Compose, On-Device AI |
 | 🚀 **[OptiDroid (AppBooster)](https://github.com/androidexpert35/AppBooster)** | ART runtime optimizer — batch compile all apps via dex2oat | Kotlin, Compose, Shizuku, Clean Arch |
+| 📄 **[DocuFlow](https://github.com/androidexpert35/docuflow)** | Sleek client-side Markdown-to-PDF converter with live preview, real-time editor syntax highlighting & clickable TOC | HTML, CSS, JavaScript, Prism.js |
 | 🔊 **[XTREMEMusic Magisk](https://github.com/androidexpert35/XTREMEMusic-magisk-official)** | Multi-engine audio enhancement Magisk module | Magisk, Shell |
 | 🎵 **[SoundEnhancement Unlocker](https://github.com/androidexpert35/SoundEnhancement-Unlocker)** | Unlock ClearPhase™, xLOUD™ & ClearStereo™ on Xperia | Magisk, Shell |
 | 🎧 **[Magisk aptX HD Enabler](https://github.com/androidexpert35/Magisk-aptX-HD-Enabler)** | Enable Hi-Res Bluetooth aptX™ HD systemlessly | Magisk, Shell |
 | 🎶 **[Hi-Performance DAC Enabler](https://github.com/androidexpert35/Hi-Performance-DAC-Enabler)** | Enable high-performance DAC output on Android | Magisk, Shell |
 | ⚙️ **[Magisk init.d](https://github.com/androidexpert35/Magisk-init.d)** | First Magisk module to enable init.d on any device | Magisk, Shell |
-| 📄 **[DocuFlow](https://github.com/androidexpert35/docuflow)** | Sleek client-side Markdown-to-PDF converter with live preview, real-time editor syntax highlighting & clickable TOC | HTML, CSS, JavaScript, Prism.js |
 
 ---
 
