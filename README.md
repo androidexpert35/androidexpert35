@@ -90,6 +90,35 @@ An audiophile-grade Android music player that **decodes audio itself and bypasse
 </tr>
 <tr>
 <td width="100" align="center">
+  <img src="https://img.shields.io/badge/🧩-CoreUI-4285F4?style=for-the-badge" alt="CoreUI"/>
+</td>
+<td>
+
+### [CoreUI](https://github.com/androidexpert35/CoreUI) — *A Jetpack Compose foundation for state-driven, event-based apps*
+
+A reusable presentation-layer library that provides the foundational building blocks for **Clean Architecture + MVVM + UDF** apps: a typed `UIState<T>`, a coroutine-safe `BaseViewModel`, command-based navigation that decouples ViewModels from `NavController`, and ready-to-use screen scaffolds. Published to **GitHub Packages**.
+
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-2.3-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Jetpack_Compose-Material_3-4285F4?logo=jetpackcompose&logoColor=white" alt="Compose"/>
+  <img src="https://img.shields.io/badge/Architecture-Clean_+_MVVM_+_UDF-orange" alt="Architecture"/>
+  <img src="https://img.shields.io/badge/Distribution-GitHub_Packages-181717?logo=github&logoColor=white" alt="GitHub Packages"/>
+</p>
+
+**Key Highlights:**
+- 🧱 Typed `UIState<T>` with explicit IDLE / LOADING / SUCCESS / ERROR phases — no scattered boolean flags
+- 🧠 Abstract `BaseViewModel` with built-in coroutine safety, loading/error lifecycle & effect emission
+- 🧭 Command-based `NavigationManager` — compile-time-safe typed routes, ViewModels never touch `NavController`
+- 🩹 Structured error model — seven `ResourceError` categories auto-mapped to user-facing `UIError`, DI optional (Hilt / Koin)
+
+<a href="https://github.com/androidexpert35/CoreUI">
+  <img src="https://img.shields.io/badge/📦_View_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View on GitHub"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="100" align="center">
   <img src="https://img.shields.io/badge/🤖-NotifAI-FF6F00?style=for-the-badge" alt="NotifAI"/>
 </td>
 <td>
@@ -177,6 +206,7 @@ A modern Android app that optimizes the ART (Android Runtime) compilation of eve
 | Project | Description | Tech |
 |:--------|:------------|:-----|
 | 🎧 **[Audiophile Music Player](https://github.com/androidexpert35/audiophile-music-player)** | Bit-perfect, offline-first player — USB DAC direct path, FFmpeg decoder, DSD/DoP | Kotlin, Compose, FFmpeg/NDK, Clean Arch |
+| 🧩 **[CoreUI](https://github.com/androidexpert35/CoreUI)** | Jetpack Compose presentation library — typed UIState, BaseViewModel, command-based navigation & screen scaffolds | Kotlin, Compose, Clean Arch |
 | 🤖 **[NotifAI](https://github.com/androidexpert35/ai-notification-resume)** | On-device AI notification summaries — 100% private, multi-engine (Gemma / Gemini Nano) | Kotlin, Compose, On-Device AI |
 | 🚀 **[OptiDroid (AppBooster)](https://github.com/androidexpert35/AppBooster)** | ART runtime optimizer — batch compile all apps via dex2oat | Kotlin, Compose, Shizuku, Clean Arch |
 | 📄 **[DocuFlow](https://github.com/androidexpert35/docuflow)** | Sleek client-side Markdown-to-PDF converter with live preview, real-time editor syntax highlighting & clickable TOC | HTML, CSS, JavaScript, Prism.js |
